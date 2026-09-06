@@ -1,6 +1,6 @@
 {
-  "latestVersion": "8.0.0.0",
+  "latestVersion": "8.0.0.1",
   "minRequiredVersion": "5.4.0",
-  "releaseNotes": "Versão 8.0: Notificações nativas anti-procrastinação, haptics, melhorias de arquitetura e alta performance.",
+  "releaseNotes": "Versão 8.0.0.1: Notificações nativas anti-procrastinação, haptics, otimização R8 (app mais leve e rápido) e melhorias de arquitetura.",
   "playStoreUrl": "market://details?id=com.gillemosai.cincotask"
 }

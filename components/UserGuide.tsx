@@ -48,7 +48,7 @@ export const UserGuide: React.FC<UserGuideProps> = ({ isDarkMode, onClose, isPro
                             className={`text-[11px] mt-0.5 select-none cursor-pointer active:scale-95 transition-transform duration-100 ${muted}`}
                             title="Clique 7 vezes para alternar o Modo Desenvolvedor"
                         >
-                            Guia rápido v7.0.0.6
+                            Guia rápido v8.0.0.1
                         </p>
                     </div>
                     <button onClick={onClose} className={`flex items-center gap-1.5 px-3 py-1.5 rounded-xl transition-colors ${isDarkMode ? 'hover:bg-slate-800 text-slate-400 hover:text-white' : 'hover:bg-slate-200 text-slate-500 hover:text-slate-800'}`}>
@@ -123,26 +123,26 @@ export const UserGuide: React.FC<UserGuideProps> = ({ isDarkMode, onClose, isPro
                         </div>
                     </div>
 
-                    {/* Novidades v7.0.0.4 */}
+                    {/* Novidades v8.0.0.1 */}
                     <div className={`rounded-2xl p-4 border-l-4 border-neon-blue ${card}`}>
-                        <h3 className={`font-bold text-sm mb-3 ${accent}`}>🎓 Novidades <span className={`text-[9px] px-1.5 py-0.5 rounded-full font-black ml-1 ${isDarkMode ? 'bg-neon-blue/20 text-neon-blue' : 'bg-blue-100 text-blue-600'}`}>v7.0.0.6</span></h3>
+                        <h3 className={`font-bold text-sm mb-3 ${accent}`}>🎓 Novidades <span className={`text-[9px] px-1.5 py-0.5 rounded-full font-black ml-1 ${isDarkMode ? 'bg-neon-blue/20 text-neon-blue' : 'bg-blue-100 text-blue-600'}`}>v8.0.0.1</span></h3>
                         <div className="space-y-2.5">
                             <div className="flex items-start gap-2.5">
-                                <span className="text-base shrink-0">📅</span>
+                                <span className="text-base shrink-0">🔔</span>
                                 <p className={`text-[12px] leading-relaxed ${muted}`}>
-                                    <strong className={isDarkMode ? 'text-slate-200' : 'text-slate-700'}>Agenda Diária Pro:</strong> Visualize e gerencie seus compromissos do dia com uma timeline visual, calendário lateral e modal completo de criação de eventos — disponível no menu ☰.
+                                    <strong className={isDarkMode ? 'text-slate-200' : 'text-slate-700'}>Notificações nativas anti-procrastinação:</strong> Lembretes e alarmes agora disparam direto pelo sistema do celular, mesmo com o app fechado.
                                 </p>
                             </div>
                             <div className="flex items-start gap-2.5">
-                                <span className="text-base shrink-0">✨</span>
+                                <span className="text-base shrink-0">📳</span>
                                 <p className={`text-[12px] leading-relaxed ${muted}`}>
-                                    <strong className={isDarkMode ? 'text-slate-200' : 'text-slate-700'}>Avatares 3D do Einstein:</strong> 5 novos moods tridimensionais neon (Foco, Vitória, Zen, Mentor e Desafio) que reagem dinamicamente à sua lista de tarefas e ações!
+                                    <strong className={isDarkMode ? 'text-slate-200' : 'text-slate-700'}>Haptics:</strong> Vibração tátil ao concluir, adicionar e remover tarefas para um feedback mais satisfatório.
                                 </p>
                             </div>
                             <div className="flex items-start gap-2.5">
                                 <span className="text-base shrink-0">⚡</span>
                                 <p className={`text-[12px] leading-relaxed ${muted}`}>
-                                    <strong className={isDarkMode ? 'text-slate-200' : 'text-slate-700'}>Nova Logo Harmonizada:</strong> Design moderno e minimalista integrando a letra "T" (Task) e o número "5" perfeitamente dentro do raio de foco em ciano/magenta.
+                                    <strong className={isDarkMode ? 'text-slate-200' : 'text-slate-700'}>Performance e arquitetura:</strong> Nova base de dados local, otimização R8 e ajustes de exibição de ponta a ponta para um app mais leve e rápido.
                                 </p>
                             </div>
                         </div>
