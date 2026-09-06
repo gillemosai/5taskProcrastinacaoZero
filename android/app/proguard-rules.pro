@@ -44,4 +44,16 @@
 
 # Suprimir avisos comuns de bibliotecas opcionais
 -dontwarn javax.annotation.**
+-dontwarn javax.annotation.concurrent.**
 -dontwarn kotlin.**
+
+# Anotacoes de compilacao ausentes em runtime (ErrorProne / Guava / Checker)
+-dontwarn com.google.errorprone.annotations.**
+-dontwarn com.google.errorprone.annotations.CanIgnoreReturnValue
+-dontwarn com.google.errorprone.annotations.CheckReturnValue
+-dontwarn com.google.errorprone.annotations.Immutable
+-dontwarn com.google.errorprone.annotations.RestrictedApi
+-dontwarn com.google.j2objc.annotations.**
+-dontwarn org.checkerframework.**
+-dontwarn javax.lang.model.element.Modifier
+-dontwarn com.google.auto.value.**
