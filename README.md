@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://5task-procrastinacao-zero.vercel.app/" target="_blank">
+  <a href="https://5task-seven.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/TESTAR_AGORA-CLIQUE_AQUI-5e17eb?style=for-the-badge&logo=rocket" alt="Testar Agora">
   </a>
 </p>
@@ -87,10 +87,13 @@ Na versão **5.0**, expandimos o sistema de **Tarefas Recorrentes** para até **
 
 ## 🛠️ Tecnologias de Ponta
 
-- **[React 19](https://react.dev/):** A fundação para uma interface reativa e ultra-veloz.
+- **[React 18](https://react.dev/) + [Vite](https://vite.dev/) + TypeScript:** A fundação para uma interface reativa e ultra-veloz.
 - **[Tailwind CSS](https://tailwindcss.com/):** Design responsivo com utilitários customizados para efeitos Neon e Vidro (Glassmorphism).
 - **[Lucide React](https://lucide.dev/):** Ícones vetoriais modernos para uma navegação limpa.
-- **[IndexedDB API](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API):** Banco de dados persistente no lado do cliente.
+- **[Framer Motion](https://www.framer.com/motion/):** Animações físicas de drag & drop e transições.
+- **[IndexedDB API](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API):** Banco de dados persistente no lado do cliente (PWA).
+- **[Capacitor 8](https://capacitorjs.com/):** Empacotamento Android nativo com SQLite local, notificações locais, haptics e status bar.
+- **Backend opcional (Hostinger PHP + MySQL):** Autenticação e sincronização em nuvem em `hostinger-backend/` (veja `README_HOSTINGER.md`).
 
 ## ⚙️ Instalação e Execução
 
@@ -130,6 +133,17 @@ Para gerar a versão atualizada do aplicativo para a Google Play Store, execute 
    * Insira suas chaves de assinatura e selecione a variante **release**.
    * Clique em **Finish** para compilar o arquivo `.aab` pronto para o Google Play Console.
 
+## 📂 Estrutura do Repositório
+
+| Pasta / Arquivo | Descrição |
+|---|---|
+| `App.tsx`, `components/`, `hooks/`, `services/`, `utils/` | Código do app React (motor de tarefas, UI, Agenda Pro, Cloud/Sync, camada de banco local) |
+| `public/` | PWA: `manifest`, `sw.js`, `QUOTES.md`, `app-version.json`, páginas `privacy.html` e `delete-account.html` |
+| `android/` | Projeto Android (Capacitor), com otimização R8 |
+| `play-console/` | Material e scripts para publicação (`gerar-aab.ps1`, Bubblewrap/TWA) |
+| `hostinger-backend/` | API PHP + schema MySQL para sincronização em nuvem |
+| `agenda-diária/`, `ecommerce-grafica/` | Módulos/projetos auxiliares |
+
 ## 🗺️ Roadmap de Evolução
 
 - [x] Limite de 5 tarefas e Gamificação com Einstein.
@@ -168,7 +182,7 @@ Para gerar a versão atualizada do aplicativo para a Google Play Store, execute 
 - [x] Nova versão para liberação de teste aberto no Google Play Console, corrigindo erros de publicação (v7.0.0.4).
 - [x] Notificações nativas anti-procrastinação, haptics e status bar via Capacitor; nova camada de banco local (v8.0.0.0).
 - [x] Otimização R8 (minify + shrinkResources) para reduzir tamanho e uso de memória do app nativo; regras ProGuard para Capacitor/plugins (v8.0.0.1).
-- [ ] ☁️ Sincronização e autenticação opcional em nuvem (Vercel Postgres/Firebase).
+- [~] ☁️ Sincronização e autenticação opcional em nuvem via Hostinger (PHP + MySQL): `CloudAuthModal`, `cloudService` e API em `hostinger-backend/` (login, sync, exclusão de conta) — em desenvolvimento.
 - [ ] 📊 Relatórios de Produtividade Quântica (Insights Semanais).
 
 ---
