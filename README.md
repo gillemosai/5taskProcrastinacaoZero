@@ -1,26 +1,46 @@
-# 🧠 5task - Motor de Produtividade Procrastinação Zero
+<div align="center">
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/gillemosai/5taskProcrastinacaoZero/main/assets/5task-logo.png" width="160" alt="5task Logo">
-</p>
+# 🧠 5task — Procrastinação Zero
 
-<p align="center">
-  <strong>"Tudo deve ser feito da forma mais simples possível, mas não simplista." — Albert Einstein</strong>
-</p>
+**Gerenciador de tarefas minimalista e gamificado: no máximo 5 tarefas, concluídas em 24 horas. Funciona offline e se instala como app.**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Version-8.0.0.1-blueviolet?style=for-the-badge" alt="Version">
-  <img src="https://img.shields.io/badge/Focus-Max-00f3ff?style=for-the-badge" alt="Focus">
-  <img src="https://img.shields.io/badge/PWA-Ready-green?style=for-the-badge" alt="PWA Ready">
-  <img src="https://img.shields.io/badge/Theme-Dual-yellow?style=for-the-badge" alt="Dual Theme">
-  <img src="https://img.shields.io/badge/Feature-Procrastinacao_Zero-red?style=for-the-badge" alt="Procrastinação Zero">
-</p>
+*"Tudo deve ser feito da forma mais simples possível, mas não simplista." — Albert Einstein*
 
-<p align="center">
-  <a href="https://5task-seven.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/TESTAR_AGORA-CLIQUE_AQUI-5e17eb?style=for-the-badge&logo=rocket" alt="Testar Agora">
-  </a>
-</p>
+[![Versão](https://img.shields.io/badge/vers%C3%A3o-8.0.0.0-blueviolet)](CHANGELOG.md)
+[![PWA](https://img.shields.io/badge/PWA-pronto-brightgreen)](https://5task-procrastinacao-zero.vercel.app/)
+[![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)](https://react.dev/)
+[![Android](https://img.shields.io/badge/Android-TWA-3DDC84?logo=android&logoColor=white)](#-sobre-o-projeto)
+[![Tema](https://img.shields.io/badge/tema-claro%20%2F%20escuro-yellow)](#-sobre-o-projeto)
+[![Stars](https://img.shields.io/github/stars/gillemosai/5taskProcrastinacaoZero?style=social)](https://github.com/gillemosai/5taskProcrastinacaoZero/stargazers)
+[![Último commit](https://img.shields.io/github/last-commit/gillemosai/5taskProcrastinacaoZero)](https://github.com/gillemosai/5taskProcrastinacaoZero/commits)
+[![Site](https://img.shields.io/badge/Site-gillemosai.com-6D28D9)](https://gillemosai.com)
+[![Testar agora](https://img.shields.io/badge/TESTAR%20AGORA-clique%20aqui-5e17eb?logo=rocket&logoColor=white)](https://5task-procrastinacao-zero.vercel.app/)
+
+[Testar agora](https://5task-procrastinacao-zero.vercel.app/) · [Sobre](#-sobre-o-projeto) · [Histórico de versões](CHANGELOG.md)
+
+© 2026 **Gil Lemos** · [gillemosai.com](https://gillemosai.com)
+
+<img src="https://raw.githubusercontent.com/gillemosai/5taskProcrastinacaoZero/main/assets/5task-logo.png" width="160" alt="Logo do 5task">
+
+</div>
+
+---
+
+<details>
+<summary><b>🌍 English</b></summary>
+
+**5task** is a minimalist, gamified to-do app built on one rule: *at most 5 tasks, finished within 24 hours*. If you procrastinate, Einstein panics. It works **offline** (PWA, data stored in IndexedDB), has dark/light themes, a micro-Kanban per task, recurring tasks, and is installable on Android and iOS.
+
+**Try it:** https://5task-procrastinacao-zero.vercel.app/ · **Stack:** React 19, Tailwind CSS, Framer Motion, IndexedDB, Capacitor (Android).
+
+```bash
+git clone https://github.com/gillemosai/5taskProcrastinacaoZero.git
+cd 5taskProcrastinacaoZero && npm install && npm run dev
+```
+
+Version history: [CHANGELOG.md](CHANGELOG.md).
+
+</details>
 
 ---
 
@@ -30,7 +50,7 @@ O **5task** é um gerenciador de tarefas minimalista e gamificado, desenhado sob
 
 Na versão **5.0**, expandimos o sistema de **Tarefas Recorrentes** para até **5 recorrentes no total**, com gerenciamento inteligente que mantém **2 recorrentes visíveis na tela principal** e disponibiliza as demais na aba dedicada **Recorrentes**, além de guiar o usuário com banners informativos automáticos.
 
-## ✨ Funcionalidades Principais (Atualizado v8.0.0.1)
+## ✨ Funcionalidades Principais (Atualizado v7.0.0.4)
 
 - **⚡ Renascimento Visual: Logotipo "T-Raio" (v6.0.0.3):** Nova identidade visual minimalista, simétrica e harmônica baseada na fusão da letra **"T"** (Task) com o **Raio** (Foco/Produtividade) estilizados sobre a curva do número **"5"**. Cores em gradiente ciano e magenta com acabamento neon de alta qualidade.
 - **🧠 5 Expressões Inéditas do Einstein 3D Neon (v6.0.0.3):** Reações emotivas e expressivas geradas em alta definição (estilo animação 3D Pixar) com luzes neon para aumentar a conexão emocional e a imersão com o usuário:
@@ -87,20 +107,17 @@ Na versão **5.0**, expandimos o sistema de **Tarefas Recorrentes** para até **
 
 ## 🛠️ Tecnologias de Ponta
 
-- **[React 18](https://react.dev/) + [Vite](https://vite.dev/) + TypeScript:** A fundação para uma interface reativa e ultra-veloz.
+- **[React 19](https://react.dev/):** A fundação para uma interface reativa e ultra-veloz.
 - **[Tailwind CSS](https://tailwindcss.com/):** Design responsivo com utilitários customizados para efeitos Neon e Vidro (Glassmorphism).
 - **[Lucide React](https://lucide.dev/):** Ícones vetoriais modernos para uma navegação limpa.
-- **[Framer Motion](https://www.framer.com/motion/):** Animações físicas de drag & drop e transições.
-- **[IndexedDB API](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API):** Banco de dados persistente no lado do cliente (PWA).
-- **[Capacitor 8](https://capacitorjs.com/):** Empacotamento Android nativo com SQLite local, notificações locais, haptics e status bar.
-- **Backend opcional (Hostinger PHP + MySQL):** Autenticação e sincronização em nuvem em `hostinger-backend/` (veja `README_HOSTINGER.md`).
+- **[IndexedDB API](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API):** Banco de dados persistente no lado do cliente.
 
 ## ⚙️ Instalação e Execução
 
 1.  **Clone o repositório:**
     ```bash
-    git clone https://github.com/gillemosai/5task-android.git
-    cd 5task-android
+    git clone https://github.com/gillemosai/5taskProcrastinacaoZero.git
+    cd 5taskProcrastinacaoZero
     ```
 2.  **Instale as dependências:**
     ```bash
@@ -133,56 +150,11 @@ Para gerar a versão atualizada do aplicativo para a Google Play Store, execute 
    * Insira suas chaves de assinatura e selecione a variante **release**.
    * Clique em **Finish** para compilar o arquivo `.aab` pronto para o Google Play Console.
 
-## 📂 Estrutura do Repositório
+## 🗺️ Roadmap
 
-| Pasta / Arquivo | Descrição |
-|---|---|
-| `App.tsx`, `components/`, `hooks/`, `services/`, `utils/` | Código do app React (motor de tarefas, UI, Agenda Pro, Cloud/Sync, camada de banco local) |
-| `public/` | PWA: `manifest`, `sw.js`, `QUOTES.md`, `app-version.json`, páginas `privacy.html` e `delete-account.html` |
-| `android/` | Projeto Android (Capacitor), com otimização R8 |
-| `play-console/` | Material e scripts para publicação (`gerar-aab.ps1`, Bubblewrap/TWA) |
-| `hostinger-backend/` | API PHP + schema MySQL para sincronização em nuvem |
-| `agenda-diária/`, `ecommerce-grafica/` | Módulos/projetos auxiliares |
+O histórico do que já foi entregue está no [CHANGELOG](CHANGELOG.md). Próximos passos:
 
-## 🗺️ Roadmap de Evolução
-
-- [x] Limite de 5 tarefas e Gamificação com Einstein.
-- [x] Persistência local com IndexedDB.
-- [x] Micro-Kanban por tarefa.
-- [x] Sistema de Temas Claro/Escuro (v78).
-- [x] Priorização Colorida e Reordenação Animada (v78).
-- [x] Expiração de 27 horas (Procrastinação Zero - v79).
-- [x] Painel visual do Einstein em Pânico (v79).
-- [x] Otimização das imagens dos avatares para o PWA / Wrapper.
-- [x] Correção de sobreposição de tags visuais em tarefas longas.
-- [x] Implementação do Banco de Pontos Offline / Gamification Local no IndexedDB.
-- [x] Nova Funcionalidade de Arquivos e Vidas de Resgate (v4.1.0).
-- [x] TWA Experience em Full Screen: Integração resolvida com Google Play Developer signatures (v4.2.1).
-- [x] Tarefas Recorrentes e Painel Analógico de Foco Diário (v4.2.1).
-- [x] Expansão de Recorrentes para 5 tarefas, gerenciamento inteligente com aba dedicada (v5.0).
-- [x] Banners informativos auto-dismiss e botão "ver+ recorrentes" (v5.0).
-- [x] Modal "Dia Produtivo" ao completar 3 tarefas, contador diário e botão "Fazer novamente" (v5.0).
-- [x] Menu em leque animado com 3 tipos de tarefa: Lista, Tarefa, Recorrente (v5.1).
-- [x] Tarefas tipo Lista com checklist interativo, progresso e auto-complete (v5.1).
-- [x] Correções de layout mobile no menu em leque e checklist colapsado por padrão (v5.1.1).
-- [x] Descrição de tarefas compacta com clamp de 2 linhas e "ver mais/ver menos" (v5.3.0).
-- [x] Botão Kanban "Quebrar em etapas" sempre visível em tarefas ativas (v5.3.0).
-- [x] Refinamento estético do balão de fala com SVG Path (v5.3.5).
-- [x] Externalização de frases para `QUOTES.md` e sistema de memória anti-repetição (v5.3.8).
-- [x] Correção de aspas duplicadas no balão de fala do Einstein (v5.4.0).
-- [x] WelcomeCarousel reformulado com 5 slides motivadores e botão "Pular introdução" (v5.4.0).
-- [x] Sistema de dicas contextuais com Einstein (1ª conclusão, aba Concluídas, Arquivo) (v5.4.0).
-- [x] Modal "O que é isso?" na tela Visão explicando o método de Petr Ludwig (v5.4.0).
-- [x] Identidade visual harmônica "T-Raio" e 5 novos avatares Einstein 3D Neon (v6.0.0.0).
-- [x] Correção no carregamento do logotipo do app no Android (geração de ícones/splash nativos) e atualização do SW para v6.0.0.3.
-- [x] Agenda Diária Pro integrada ao 5Task (exclusivo desktop/PWA) com visão de timeline, calendário lateral e gestão completa de compromissos (v7.0.0.0).
-- [x] Atualização do Service Worker e PWA cache para v7.0.0.0.
-- [x] Correção no botão de adicionar tarefa recorrente para abrir o subset do menu radial (v7.0.0.1).
-- [x] Acessibilidade de cores (WCAG), remoção de blur e transição dinâmica com troca de lugar das fatias no menu em leque (v7.0.0.2).
-- [x] Nova versão para liberação de teste aberto no Google Play Console, corrigindo erros de publicação (v7.0.0.4).
-- [x] Notificações nativas anti-procrastinação, haptics e status bar via Capacitor; nova camada de banco local (v8.0.0.0).
-- [x] Otimização R8 (minify + shrinkResources) para reduzir tamanho e uso de memória do app nativo; regras ProGuard para Capacitor/plugins (v8.0.0.1).
-- [~] ☁️ Sincronização e autenticação opcional em nuvem via Hostinger (PHP + MySQL): `CloudAuthModal`, `cloudService` e API em `hostinger-backend/` (login, sync, exclusão de conta) — em desenvolvimento.
+- [ ] ☁️ Sincronização e autenticação opcional em nuvem (Vercel Postgres/Firebase).
 - [ ] 📊 Relatórios de Produtividade Quântica (Insights Semanais).
 
 ---
