@@ -36,3 +36,5 @@ Lista do que já foi entregue, da mais antiga para a mais recente.
 - Correção no botão de adicionar tarefa recorrente para abrir o subset do menu radial (v7.0.0.1).
 - Acessibilidade de cores (WCAG), remoção de blur e transição dinâmica com troca de lugar das fatias no menu em leque (v7.0.0.2).
 - Nova versão para liberação de teste aberto no Google Play Console, corrigindo erros de publicação (v7.0.0.4).
+- Notificações nativas anti-procrastinação, haptics e status bar via Capacitor; nova camada de banco local (v8.0.0.0).
+- Otimização R8 (minify + shrinkResources) para reduzir tamanho e uso de memória do app nativo; regras ProGuard para Capacitor/plugins (v8.0.0.1).
